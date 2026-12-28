@@ -8,12 +8,10 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&amp;logo=rust&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Rust">
   <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&amp;logo=typescript&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="TypeScript">
   <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&amp;logo=nodedotjs&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Node.js">
   <img src="https://img.shields.io/badge/React-161b22?style=flat-square&amp;logo=react&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="React">
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&amp;logo=python&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Python">
-  <img src="https://img.shields.io/badge/Tauri-161b22?style=flat-square&amp;logo=tauri&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Tauri">
   <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&amp;logo=docker&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Docker">
   <img src="https://img.shields.io/badge/Fluxer-8BF098?style=flat-square&amp;logoColor=0D1117&amp;labelColor=0D1117" alt="Fluxer">
 </p>
