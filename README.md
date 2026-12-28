@@ -2,7 +2,26 @@
   <img src="./Banner.png" width="100%" alt="Ziad Agamy" />
 </p>
 
-I'm Ziad, a developer and music producer in Egypt. I build bots, tools and small worlds for [Fluxer](https://fluxer.com), and I make electronic music as [AGAMY](https://linktr.ee/agamymusic). Most of what I build starts as something I wanted to exist.
+<p align="center">
+  I'm Ziad, a developer and music producer in Egypt. I build bots, tools and small worlds for <a href="https://fluxer.com">Fluxer</a>, and I make electronic music as <a href="https://linktr.ee/agamymusic">AGAMY</a>.<br>
+  Most of what I build starts as something I wanted to exist.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Rust-161b22?style=flat-square&amp;logo=rust&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Rust">
+  <img src="https://img.shields.io/badge/TypeScript-161b22?style=flat-square&amp;logo=typescript&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="TypeScript">
+  <img src="https://img.shields.io/badge/Node.js-161b22?style=flat-square&amp;logo=nodedotjs&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Node.js">
+  <img src="https://img.shields.io/badge/React-161b22?style=flat-square&amp;logo=react&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="React">
+  <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&amp;logo=python&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Python">
+  <img src="https://img.shields.io/badge/Tauri-161b22?style=flat-square&amp;logo=tauri&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Tauri">
+  <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&amp;logo=docker&amp;logoColor=8BF098&amp;labelColor=0D1117" alt="Docker">
+  <img src="https://img.shields.io/badge/Fluxer-8BF098?style=flat-square&amp;logoColor=0D1117&amp;labelColor=0D1117" alt="Fluxer">
+</p>
+
+<p align="center">
+  <img height="170" src="https://github-stats-extended.vercel.app/api?username=ZiadAgamy&amp;show_icons=true&amp;bg_color=0D1117&amp;title_color=8BF098&amp;icon_color=8BF098&amp;text_color=c9d1d9&amp;border_color=30363d&amp;rank_icon=github&amp;include_all_commits=true&amp;count_private=true" alt="GitHub stats">
+  <img height="170" src="https://github-stats-extended.vercel.app/api/top-langs/?username=ZiadAgamy&amp;layout=compact&amp;bg_color=0D1117&amp;title_color=8BF098&amp;text_color=c9d1d9&amp;border_color=30363d&amp;langs_count=8" alt="Top languages">
+</p>
 
 ## Latest
 
@@ -82,19 +101,21 @@ The Arabic community on Fluxer, which I run.
 
 ## Music
 
-<table>
-<tr>
-<td width="150" valign="top">
-<img src="https://ziadagamy.vercel.app/art/artist.jpg" width="140" alt="AGAMY">
-</td>
-<td valign="top">
-<b>AGAMY</b> — electronic music from Egypt, out on <a href="https://linktr.ee/agamymusic">Spotify, Apple Music, YouTube and Anghami</a>. Some of it ends up in FluxerLand.
-</td>
-</tr>
-</table>
+<p align="center">
+  <img src="https://ziadagamy.vercel.app/art/artist.jpg" width="130" alt="AGAMY"><br>
+  <b>AGAMY</b> — electronic music from Egypt, out on <a href="https://linktr.ee/agamymusic">Spotify, Apple Music, YouTube and Anghami</a>.<br>
+  Some of it ends up in FluxerLand.
+</p>
 
 ## Elsewhere
 
-[ziadagamy.vercel.app](https://ziadagamy.vercel.app) · [Fluxer @ziadagamy](https://ziadagamy.fluxer.name) · [FluxerLand on Bluesky](https://bsky.app/profile/fluxer.land) · [Ko-fi](https://ko-fi.com/ziadagamy)
+<p align="center">
+  <a href="https://ziadagamy.vercel.app">ziadagamy.vercel.app</a> ·
+  <a href="https://ziadagamy.fluxer.name">Fluxer @ziadagamy</a> ·
+  <a href="https://bsky.app/profile/fluxer.land">FluxerLand on Bluesky</a> ·
+  <a href="https://ko-fi.com/ziadagamy">Ko-fi</a>
+</p>
 
-*The Fluxer projects here are fan-made and not affiliated with Fluxer Platform AB.*
+<p align="center">
+  <sub>The Fluxer projects here are fan-made and not affiliated with Fluxer Platform AB.</sub>
+</p>
