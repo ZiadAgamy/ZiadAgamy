@@ -23,6 +23,10 @@
 
 ## Latest
 
+<p align="center">
+  <a href="https://github.com/ZiadAgamy/SpicyLab"><img src="./art/spicylab.png" width="100%" alt="SpicyLab"></a>
+</p>
+
 **SpicyLab** — a desktop music studio. Audio and MIDI on a timeline, a piano roll, a mixer, export. Rust audio engine, Tauri shell, React interface. Early, and moving fast. [Source](https://github.com/ZiadAgamy/SpicyLab)
 
 ## Projects
