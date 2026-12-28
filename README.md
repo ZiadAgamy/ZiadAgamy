@@ -30,7 +30,7 @@
   <img src="https://img.shields.io/badge/Python-161b22?style=flat-square&logo=python&logoColor=8BF098&labelColor=0D1117" alt="Python">
   <img src="https://img.shields.io/badge/Tauri-161b22?style=flat-square&logo=tauri&logoColor=8BF098&labelColor=0D1117" alt="Tauri">
   <img src="https://img.shields.io/badge/Docker-161b22?style=flat-square&logo=docker&logoColor=8BF098&labelColor=0D1117" alt="Docker">
-  <img src="https://img.shields.io/badge/Fluxer-161b22?style=flat-square&logoColor=8BF098&labelColor=0D1117" alt="Fluxer">
+  ![Fluxer](https://img.shields.io/badge/Fluxer-0d1117?style=flat-square&labelColor=161b22&logo=fluxer&logoColor=8BF098)
 </p>
 
 ---
