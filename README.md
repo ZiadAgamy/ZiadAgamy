@@ -67,7 +67,7 @@ Build a Fluxer bot by snapping blocks together, read the real Python they write,
 <br><br>
 <b>Melzo</b>
 <br>
-Music in your voice channels, from Spotify, YouTube, Deezer and Anghami.
+The music bot for Zrzur (زرزور) — Spotify, YouTube, Deezer and Anghami, playing in your voice channels.
 <br><br>
 <a href="https://melzobot.xyz">melzobot.xyz</a>
 </td>
