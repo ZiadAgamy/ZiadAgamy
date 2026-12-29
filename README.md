@@ -135,7 +135,6 @@ Small utilities and automation projects from my GitHub:
 
 - **[fluxer-bot-status](https://github.com/ZiadAgamy/fluxer-bot-status)** — a utility for keeping Fluxer bot status information updated.
 - **[fluxer-keepalive](https://github.com/ZiadAgamy/fluxer-keepalive)** — keeps a Fluxer account online.
-- **weather-status** — a GitHub Actions job that updates my GitHub status with Cairo's weather every hour.
 
 ---
 
